@@ -1,6 +1,6 @@
 ---
 name: sigmaos-ironbar-maintenance
-description: Maintain SigmaOS-ironbar (system): SigmaOS SigmaOS-ironbar component
+description: "Maintain SigmaOS-ironbar (system): SigmaOS SigmaOS-ironbar component"
 ---
 
 # SigmaOS-ironbar Maintenance & Parity Skill
