@@ -3,7 +3,7 @@ name = "SigmaOS-ironbar"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS SigmaOS-ironbar component"
+description = "ironbar — SigmaOS bar configuration tool"
 upstream = []
 
 [contract]
