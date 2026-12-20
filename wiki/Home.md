@@ -1,6 +1,6 @@
 # SigmaOS-ironbar
 
-SigmaOS SigmaOS-ironbar component
+ironbar — SigmaOS bar configuration tool.
 
 ## Overview
 
