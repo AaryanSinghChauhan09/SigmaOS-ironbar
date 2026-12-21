@@ -1,6 +1,6 @@
 # SigmaOS-ironbar Component Wiki
 
-SigmaOS SigmaOS-ironbar component
+ironbar — SigmaOS bar configuration tool
 
 ## Component contract
 
