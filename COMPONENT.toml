@@ -7,7 +7,7 @@ description = "ironbar — SigmaOS bar configuration tool"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-ironbar"]
 depends_on = []
 
 [maturity]
