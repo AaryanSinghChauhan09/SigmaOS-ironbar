@@ -4,7 +4,7 @@ ironbar — SigmaOS bar configuration tool
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-ironbar`
 - **Maturity:** Implemented
 - **Language:** rust
 
