@@ -1,10 +1,10 @@
 # SigmaOS-ironbar
 
-ironbar — SigmaOS bar configuration tool.
+SigmaOS bar configuration tool.
 
 ## Overview
 
-`SigmaOS-ironbar` — ironbar — SigmaOS bar configuration tool. It follows the fleet-wide
+`SigmaOS-ironbar` — SigmaOS bar configuration tool. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
