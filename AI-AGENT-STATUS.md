@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-ironbar
-- **Description:** SigmaOS bar configuration tool
+- **Description:** Bar configuration tool
 - **Implementation:** Rust — 4 source file(s), ~759 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2

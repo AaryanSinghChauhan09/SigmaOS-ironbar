@@ -1,6 +1,6 @@
 # SigmaOS-ironbar
 
-- **Description:** SigmaOS bar configuration tool
+- **Description:** Bar configuration tool
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~749 non-empty LOC
 - **Tests:** `tests/` present
